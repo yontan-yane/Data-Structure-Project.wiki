@@ -1,4 +1,4 @@
-Request
+Mid-term Proposal Request:
 1. Introduction /Your topic and motivation
 2. Search tricks /Your score formulation
 3. System design /Class diagrams [proposal sample]
